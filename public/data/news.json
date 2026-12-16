@@ -1,0 +1,539 @@
+[
+  {
+    "id": "tech0",
+    "category": "AI 与模型",
+    "tag": "新模型",
+    "title": "OpenAI 发布 GPT-6.3 Astra",
+    "intro": "一张草图能否直接变成手机和电脑上都能用的网站？OpenAI 新发布的旗舰模型 Astra，重点改进了编程、视觉设计和分析能力。",
+    "body": "据 OpenAI 介绍，Astra 在 Codex 中能沿用项目已有的代码规范，并测试自己的改动。它也能对照两份报告，指出证据在哪些地方出现分歧。ChatGPT 正向符合条件的用户分批开放，API 同期推出。",
+    "thought": "拿一张纸上的界面草图做实验。把浏览器缩到手机宽度，再实际点一遍每个按钮。对比截图更容易发现，哪些交互细节仍然需要你来定义。",
+    "source": "OpenAI",
+    "date": "2026-12-11",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "astra",
+      "label": "GPT-6.3 Astra"
+    }
+  },
+  {
+    "id": "extra-99",
+    "category": "前沿科技",
+    "tag": "桌面助手",
+    "title": "说一句话，让 ChatGPT 在 Mac 上动手",
+    "intro": "OpenAI 推出 Skydive。通过 macOS 版 ChatGPT，你可以用文字或语音描述任务，看着它在屏幕上操作，过程中随时补充要求。",
+    "body": "想象你正从十几张图里挑一张做封面。与其一开始就说清所有条件，你可以看到第一轮结果后再说“保留横图，把色调偏冷的排到前面”。任务从一次性下指令变成了边看边调整。",
+    "thought": "把整理和发送分开，你会允许它自动做到哪一步？",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/meet-skydive",
+    "date": "2026-12-14",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "new99",
+      "label": "桌面助手"
+    }
+  },
+  {
+    "id": "tech1",
+    "category": "AI 与模型",
+    "tag": "决策模型",
+    "title": "Google 推出 Gemini Decision 2",
+    "intro": "Google 更新了 Decisions API，称新模型在处理长材料、同时理解多种输入，以及给任务分配处理路径时有明显进步。",
+    "body": "想象一个服务台，每次都要读完对话、看懂截图，再决定该把请求转给谁。负责做这一步判断的模型，即使自己不写最终答案，也能影响每个请求要等多久。",
+    "thought": "如果把请求分错一次需要重新排队，你更在意判断速度，还是它能在拿不准时主动请人复核？",
+    "source": "Google",
+    "date": "2026-12-15",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "decision",
+      "label": "Gemini Decision 2"
+    }
+  },
+  {
+    "id": "first-13",
+    "category": "前沿科技",
+    "tag": "机器视觉",
+    "title": "机器人如何认出地图里的街角",
+    "intro": "没有 GPS，MIT 的 Meridian 系统尝试把地面视野和空中拍摄的照片对起来，让机器人找到自己的位置。",
+    "body": "俯瞰时的屋顶，到了街上只剩下一段立面。要认出同一个地方，机器得跨过视角差异，寻找两幅画面仍然共有的空间关系。",
+    "thought": "把一张航拍图和你家门口的照片放在一起，哪些线索能帮助你在两者之间切换？",
+    "source": "MIT News",
+    "url": "https://news.mit.edu/2026/no-gps-no-problem-1210",
+    "date": "2026-12-10",
+    "issue": "2026-12-16",
+    "cover": {
+      "kind": "原文图",
+      "src": "./media/first-13.jpg",
+      "caption": "Meridian 研发团队与地面视野、航拍图匹配示例",
+      "credit": "Jennifer Chu, MIT",
+      "license": "CC BY-NC-ND 3.0",
+      "terms": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "source": "https://news.mit.edu/2026/no-gps-no-problem-1210",
+      "theme": "topic"
+    }
+  },
+  {
+    "id": "tech3",
+    "category": "科学与未知",
+    "tag": "计算生物学",
+    "title": "AlphaFold 开始追踪细胞里的信号",
+    "intro": "Google DeepMind 公布 AlphaFold Kinome，利用蛋白质的三维结构，研究六个物种的细胞如何传递信号。",
+    "body": "细胞里的激酶可以给其他蛋白质加上化学标记，改变它们的行为。知道蛋白质长什么样之后，研究者又往前问了一步，哪些分子可能彼此配合？",
+    "thought": "把这些关系画成线路图，哪些连线来自结构预测，哪些已经在真实的细胞里得到验证？",
+    "source": "Google DeepMind",
+    "date": "2026-12-10",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "issue": "2026-12-16",
+    "cover": {
+      "kind": "资料图",
+      "src": "./media/tech3.png",
+      "caption": "CK2 激酶四聚体结构，非此次研究成果图",
+      "credit": "David W. Litchfield",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Tertiary_Structure_of_CK2_Tetramer.png",
+      "theme": "topic"
+    }
+  },
+  {
+    "id": "extra-18",
+    "category": "意料之外",
+    "tag": "海洋生态",
+    "title": "入夜以后，海里开始了一场垂直迁徙",
+    "intro": "太阳落下，许多浮游动物、小虾和鱼从深水上升到接近海面的地方觅食。天亮前，它们又会向深处移动。",
+    "body": "这场往返每天都在发生，却很难从海面察觉。《史密森尼》杂志追踪了科学家面临的新问题。随着海水升温、部分水域含氧量下降，动物可以停留的深度也在变化。",
+    "thought": "把世界地图转个方向，横轴画时间，纵轴画深度。你会在哪里看到早晚高峰？",
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
+    "date": "2026-12-10",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "new18",
+      "label": "海洋生态"
+    }
+  },
+  {
+    "id": "tech2",
+    "category": "前沿科技",
+    "tag": "开发工具",
+    "title": "Copilot 可以在云端运行和测试应用了",
+    "intro": "GitHub 为 Copilot 云端会话加入操作计算机的能力。用户可以让它运行、测试和调试应用，省去在本机搭建环境的步骤。",
+    "body": "过去，收到一段改好的代码，通常得有人在电脑上把应用跑起来。现在可以把运行和检查也写进任务，要求它说明验证过哪些操作，哪些没测到。",
+    "thought": "试着要求它在两种屏幕尺寸下完成一次表单提交。你需要看到哪些证据，才会相信这次修改有效？",
+    "source": "GitHub",
+    "date": "2026-12-15",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "code",
+      "label": "Copilot"
+    }
+  },
+  {
+    "id": "first-61",
+    "category": "科学与未知",
+    "tag": "太空探测",
+    "title": "太阳的领地，边缘是什么形状",
+    "intro": "NASA 的 IMAP 探测器在任务最初六个月里，发现了日球层形状的新细节和此前未见的结构。",
+    "body": "太阳风向外吹出一片巨大的空间，这就是日球层。我们在它的内部，要弄清外面的轮廓，得把探测器接收的信号拼成一张图。",
+    "thought": "想象身处一顶看不清边缘的帐篷，怎样靠各个方向传来的动静画出它的外形？",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+    "date": "2026-12-15",
+    "issue": "2026-12-16",
+    "cover": {
+      "kind": "原文图",
+      "src": "./media/first-61.jpg",
+      "caption": "IMAP 日球层科学可视化",
+      "credit": "NASA Scientific Visualization Studio",
+      "license": "NASA 媒体规范",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "source": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "theme": "topic"
+    }
+  },
+  {
+    "id": "extra-56",
+    "category": "AI 与模型",
+    "tag": "语音识别",
+    "title": "Gemini 新转写模型能先读一份术语表",
+    "intro": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1，分别处理实时语音和长录音。开发者可以预先提供最多一千个专用词。",
+    "body": "采访里最容易转错的，往往恰好是最值得记下的部分，比如人名、药名或材料名称。把展览名录交给转写工具，就给了它一份辨别读音相近词语的参考。",
+    "thought": "拿同一段采访做两次转写，只给其中一次提供术语表。专有名词的错误减少了多少？",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "date": "2026-12-10",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "new56",
+      "label": "语音识别"
+    }
+  },
+  {
+    "id": "tech4",
+    "category": "前沿科技",
+    "tag": "工业仿真",
+    "title": "让 AI 搭建一间虚拟实验室",
+    "intro": "英伟达介绍了开发者如何结合前沿模型与 Omniverse 软件库，把场景素材、物理计算和画面渲染串成一个可运行的仿真应用。",
+    "body": "搭建一条虚拟生产线，既要把设备放对位置，也要确定碰撞和运动是否符合真实条件。模型可以协助连接开发步骤，仿真的可信度仍要靠测量来验证。",
+    "thought": "一个球从桌面滚落，画面再逼真也不代表物理参数正确。你会拿什么现实数据来校准它？",
+    "source": "NVIDIA",
+    "date": "2026-12-10",
+    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "simulation",
+      "label": "Omniverse"
+    }
+  },
+  {
+    "id": "first-52",
+    "category": "艺术与设计",
+    "tag": "旋转雕塑",
+    "title": "当几何开始转动",
+    "intro": "在古老的教堂前，艺术家 SpY 让同一种几何单元反复旋转。形状没有改变，眼前的图案却没有一刻相同。",
+    "body": "这件名为 ITERATION 的永久装置，以圣母诞生教堂的建筑为背景。石墙给了眼睛一个固定的参照，动的部分才显得格外清晰。",
+    "thought": "看原作时试着只盯住一个边角，再把视线放回整体。局部简单的运动，怎样在远处变成一幅复杂的画？",
+    "source": "designboom",
+    "url": "https://www.designboom.com/art/spy-permanent-kinetic-sculpture-rotating-geometry-historic-stone-church-france-iteration/",
+    "date": "2026-12-16",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "rotation",
+      "label": "ITERATION"
+    }
+  },
+  {
+    "id": "extra-30",
+    "category": "未来生活",
+    "tag": "社区能源",
+    "title": "一座市场，为什么需要自己的小电网？",
+    "intro": "在尼日利亚首都阿布贾，Green Village Electricity 用一套一兆瓦的微电网，把乌塞市场接入了现有电网。",
+    "body": "《IEEE Spectrum》回顾了尼日利亚两家小型供电企业从种子资助走向更大规模投资的过程。市场里的商铺挨得近，一套供电系统能服务很多人，也给小企业提供了验证经营模式的机会。",
+    "thought": "如果要评估这套系统，你会记录装了多少设备，还是逐家询问商户每周少停电几小时？",
+    "source": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+    "date": "2026-12-11",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "new30",
+      "label": "社区能源"
+    }
+  },
+  {
+    "id": "tech5",
+    "category": "AI 与模型",
+    "tag": "开放权重",
+    "title": "Kimi K3.1 Pro 接入 GitHub Copilot",
+    "intro": "GitHub 宣布，月之暗面的开放权重模型 Kimi K3.1 Pro 已在 Copilot 正式可用，面向需要多步操作的编程任务。",
+    "body": "想体验模型的人可以从已有的编程工具进入。开放权重和产品接入是两件事，前者关系到谁能自行部署，后者决定日常工具里有哪些选项。",
+    "thought": "让两种模型修同一个小问题，同时记录它们改了多少无关文件、有没有测试，以及你需要介入几次。",
+    "source": "GitHub",
+    "date": "2026-12-15",
+    "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "kimi",
+      "label": "Kimi K3.1 Pro"
+    }
+  },
+  {
+    "id": "first-53",
+    "category": "前沿科技",
+    "tag": "电子纸",
+    "title": "把一张彩色照片挂回钥匙圈",
+    "intro": "柯达 SlideTag 把彩色电子纸放进老式幻灯片的边框里，还集成了定位功能。",
+    "body": "外形借用了 1935 年 Kodachrome 的幻灯片装框。曾经用来拿取和保存影像的边框，如今成了微型屏幕的外壳。",
+    "thought": "当一块屏幕只能一直展示一张照片，你会选哪一张？这个选择和刷相册的体验相差多远？",
+    "source": "designboom",
+    "url": "https://www.designboom.com/technology/kodak-retro-film-slide-keychain-photos-color-e-ink-location-tracker-reto/",
+    "date": "2026-12-15",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "slide",
+      "label": "SlideTag"
+    }
+  },
+  {
+    "id": "extra-53",
+    "category": "科学与未知",
+    "tag": "冷冻电镜",
+    "title": "从一叠模糊的平面影像里拼出分子",
+    "intro": "OpenAI 和 Ligo Biosciences 推出 CryoAnalysisBench，用 100 项冷冻电镜任务检验 AI 从实验数据重建分子结构的能力。",
+    "body": "可以把它想成从许多角度拍摄同一个物体，却不知道每张照片的拍摄方向。研究团队报告，GPT-6.2 Astra 在部分较简单的结构上达到了接近专家的结果。复杂样本仍需单独检验。",
+    "thought": "如果两个立体模型从正面看一模一样，下一张最有用的照片应该从哪个角度拍？",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "date": "2026-12-10",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "new53",
+      "label": "冷冻电镜"
+    }
+  },
+  {
+    "id": "first-9",
+    "category": "科学与未知",
+    "tag": "恒星物理",
+    "title": "在地球上研究恒星的炼金术",
+    "intro": "MIT 研究团队着手改造聚变实验，用来研究恒星内部的反应，以及元素怎样在其中形成。",
+    "body": "天文学家从远处看星光，实验室则能够改变条件，反复观察反应的一小部分。两个相距极远的观察位置指向同一个问题。",
+    "thought": "当研究对象太大、太远，哪些局部现象可以搬到手边重新创造？",
+    "source": "MIT News",
+    "url": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
+    "date": "2026-12-11",
+    "issue": "2026-12-16",
+    "cover": {
+      "kind": "资料图",
+      "src": "./media/first-9.jpg",
+      "caption": "美国国家点火装置靶室建设，非 MIT 实验现场",
+      "credit": "Lawrence Livermore National Laboratory",
+      "license": "美国公有领域",
+      "terms": "https://commons.wikimedia.org/wiki/File:NIF_target_chamber_construction.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:NIF_target_chamber_construction.jpg",
+      "theme": "topic"
+    }
+  },
+  {
+    "id": "tech6",
+    "category": "前沿科技",
+    "tag": "能源技术",
+    "title": "电网堵车时，AI 怎样找出绕行路线",
+    "intro": "Google DeepMind 介绍了 CANOS-PST 和 CANOS-Switch 两套工具，称它们可在毫秒级时间内为电网调度人员寻找缓解拥塞的方案。",
+    "body": "有些输电线路已经很忙，另一些还有余量。改变电网中的一处设置，可能同时影响多条线路。快速筛选方案能为调度人员争取更多核验时间。",
+    "thought": "如果一条建议只花几毫秒就能生成，确认它在真实电网中可行又需要多久？",
+    "source": "Google DeepMind",
+    "date": "2026-12-11",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "issue": "2026-12-16",
+    "cover": {
+      "kind": "资料图",
+      "src": "./media/tech6.jpg",
+      "caption": "落日下的输电塔",
+      "credit": "Novoklimov",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Electricity_pylons,_sunset_03.jpg",
+      "theme": "topic"
+    }
+  },
+  {
+    "id": "extra-21",
+    "category": "前沿科技",
+    "tag": "软件工程",
+    "title": "哪些代码改动可以让 AI 先审？",
+    "intro": "印度电商平台 Meesho 用 GPT-6.1 Sol 和 Codex SDK 搭建了代码审查系统，把风险较高的修改留给工程师判断。",
+    "body": "据 OpenAI 发布的客户案例，这套系统会寻找能够证实的问题。一个有用的区别是，审查者能否描述出触发错误的具体情况。这样团队才能把注意力集中到可能影响用户的改动上。",
+    "thought": "假设只改了按钮上的一个词，放在帮助页面和付款页面，你会给它们同样的风险等级吗？",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "date": "2026-12-15",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "new21",
+      "label": "软件工程"
+    }
+  },
+  {
+    "id": "first-12",
+    "category": "AI 与模型",
+    "tag": "人工智能",
+    "title": "让 AI 先挑一种解题方法",
+    "intro": "MIT 介绍了 AlgoPilot，尝试帮助语言模型在处理复杂任务前选择更合适的求解策略。",
+    "body": "给机器人安排任务、给供应链分配资源，都要在许多可能的顺序之间做选择。研究者把选择解决问题的方法也变成了一道可以研究的问题。",
+    "thought": "下次遇到复杂任务，先列出三种解法再动手。你根据什么判断该选哪一种？",
+    "source": "MIT News",
+    "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+    "date": "2026-12-10",
+    "issue": "2026-12-16",
+    "cover": {
+      "kind": "原文图",
+      "src": "./media/first-12.jpg",
+      "caption": "AlgoPilot 解题策略插图",
+      "credit": "MIT News / Getty Images",
+      "license": "CC BY-NC-ND 3.0",
+      "terms": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "source": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "theme": "topic"
+    }
+  },
+  {
+    "id": "first-64",
+    "category": "意料之外",
+    "tag": "地球观测",
+    "title": "一座湖的调色盘",
+    "intro": "NASA 展示了肯尼亚南部的马加迪湖。高盐湖面上，粉红、绿色与红色同时出现。",
+    "body": "地球观测影像把几十步之外难以察觉的色块边界放在了一起。把尺度拉到整座湖，颜色也就有了地理位置。",
+    "thought": "试着沿着颜色交界的地方读图。哪些线像岸，哪些看似笔触，却落在水面之内？",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+    "date": "2026-12-15",
+    "issue": "2026-12-16",
+    "cover": {
+      "kind": "原文图",
+      "src": "./media/first-64.jpg",
+      "caption": "马加迪湖 Landsat 卫星影像",
+      "credit": "NASA Earth Observatory / Lauren Dauphin · USGS Landsat",
+      "license": "NASA 媒体规范",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "source": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "theme": "topic"
+    }
+  },
+  {
+    "id": "tech7",
+    "category": "前沿科技",
+    "tag": "算力基础设施",
+    "title": "用电紧张时，数据中心能主动减速吗？",
+    "intro": "IEEE Spectrum 报道，一座规划容量为 96 兆瓦的数据中心预计于 2027 年初投运，计划在电网吃紧时自动降低用电。",
+    "body": "人们常讨论如何为更多计算设备供电。这个项目换了提问方式，计算任务能否配合供电节奏，在最繁忙的时候主动少用一些电？这仍是计划中的运营方案。",
+    "thought": "如果能选择，哪些任务可以晚几个小时再完成，哪些服务必须随叫随到？",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-09",
+    "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+    "issue": "2026-12-16",
+    "cover": {
+      "kind": "资料图",
+      "src": "./media/tech7.jpg",
+      "caption": "悉尼 Macquarie Telecom 机房，非报道项目现场",
+      "credit": "Lgate74",
+      "license": "CC BY 3.0",
+      "terms": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Dcentre_racks.jpg",
+      "theme": "topic"
+    }
+  },
+  {
+    "id": "extra-100",
+    "category": "科学与未知",
+    "tag": "量子研究",
+    "title": "量子计算遇上生命科学，先研究什么？",
+    "intro": "Google 公布 REPLIQA 首批入选课题。五所高校的团队将把量子技术和 AI 用于探索脑信号测量、组织修复和细菌耐药等问题。",
+    "body": "这些课题还处在研究阶段。以脑信号为例，要从复杂背景里分辨微弱变化，既要想办法测得更清楚，也要知道怎样解释读数。两件事需要不同学科的研究者合作。",
+    "thought": "读下一条量子技术新闻时，先找找实验里究竟测量了什么，再看它离实际应用还有几步。",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+    "date": "2026-12-15",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "new100",
+      "label": "量子研究"
+    }
+  },
+  {
+    "id": "first-33",
+    "category": "艺术与设计",
+    "tag": "建筑材料",
+    "title": "重庆郊外，泡沫做出一片岩层",
+    "intro": "HCCH 给一座小亭铺上泡沫制成的屋面单元，让头顶看起来悬着一块块岩石。",
+    "body": "看惯了石材，我们凭借表面纹理便会下意识地估算重量。亭子把这种经验放到了一个很难忽略的位置，正好在行人头顶。",
+    "thought": "如果把同一块材料放到脚下，这种轻与重之间的错觉还会成立吗？",
+    "source": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/16/hcch-roof-for-looking-out-pavilion-chongqing/",
+    "date": "2026-12-16",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "roof",
+      "label": "岩层屋面"
+    }
+  },
+  {
+    "id": "first-48",
+    "category": "未来生活",
+    "tag": "公共空间",
+    "title": "孩子参与设计的开普敦图书馆",
+    "intro": "the MAAK 与小读者一起设计学校图书馆，把孩子们的想法转化为阅读、聚会和玩耍的地方。",
+    "body": "图书馆里既要容得下独自看书的人，也要留出一起玩的余地。孩子参与设计，让这些同时存在的需求在动工以前就摆上了桌面。",
+    "thought": "从儿童的视线高度重看一遍房间，哪里适合躲进去，哪里最容易遇到朋友？",
+    "source": "designboom",
+    "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school/",
+    "date": "2026-12-16",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "library",
+      "label": "校园图书馆"
+    }
+  },
+  {
+    "id": "extra-65",
+    "category": "前沿科技",
+    "tag": "浏览器",
+    "title": "把反复输入的要求，存成浏览器里的一项技能",
+    "intro": "Google 更新了 Chrome 中 Gemini 的 Skills 功能。现在可以通过对话创建技能、添加自己的参考文件，并让 Gemini 为任务匹配已有技能。",
+    "body": "比如你经常浏览产品发布页，想每次都提取上市时间、适用地区和限制条件。把这三个问题连同一张空白对照表存起来，下次看新品时就能沿用同一套比较方式。",
+    "thought": "你每周会对不同网页重复问哪三个问题？其中哪一个最容易被宣传文案带偏？",
+    "source": "Google",
+    "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+    "date": "2026-12-10",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "new65",
+      "label": "浏览器"
+    }
+  },
+  {
+    "id": "first-66",
+    "category": "艺术与设计",
+    "tag": "互动艺术",
+    "title": "给物件一双眼睛，它就有了性格？",
+    "intro": "桑久保亮太的 Nicodama 探索了一个微小的变化，日常物品一旦有了眼神，人就忍不住猜测它的心思。",
+    "body": "电子艺术节重新介绍这件作品时，把注意力放在观众身上。让一件物品像个角色，有时只需要给人留下足够的想象空间。",
+    "thought": "如果一个设备会看你，你会更愿意接近它，还是会感觉自己正被观察？",
+    "source": "Ars Electronica",
+    "url": "https://ars.electronica.art/aeblog/en/2026/12/03/cutting-edge-from-object-to-subject/",
+    "date": "2026-12-03",
+    "issue": "2026-12-16",
+    "cover": {
+      "theme": "eyes",
+      "label": "Nicodama"
+    }
+  },
+  {
+    "id": "hubble48",
+    "category": "科学与未知",
+    "tag": "天文观测",
+    "title": "哈勃望向一片几乎看不见的星云",
+    "intro": "NASA 发布哈勃拍摄的煤袋星云影像。这个看起来像天空中一块缺口的区域，也是恒星形成的地方。",
+    "body": "尘埃遮住更远处恒星发来的可见光，才让这团物质显得黑暗。一片看似空白的天区，恰恰可能藏着大量物质。",
+    "thought": "再看一次星空照片里的暗处。怎样分辨那里真的空无一物，还是有东西挡在了前面？",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+    "date": "2026-12-15",
+    "issue": "2026-12-16",
+    "cover": {
+      "kind": "原文图",
+      "src": "./media/hubble48.jpg",
+      "caption": "哈勃拍摄的煤袋星云",
+      "credit": "NASA, ESA/Hubble, and R. Sahai",
+      "license": "CC BY 4.0",
+      "terms": "https://esahubble.org/copyright/",
+      "source": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "theme": "topic"
+    }
+  },
+  {
+    "id": "first-68",
+    "category": "意料之外",
+    "tag": "概念实验",
+    "title": "什么才算一台机器人？",
+    "intro": "电子艺术节从清扫、洗涤、修剪草坪这些日常动作出发，重新追问机器人的定义。",
+    "body": "自动化早已进入家里。扫地机器人听起来理所当然，可同样能自己完成一套流程的洗衣机，很少被这样称呼。",
+    "thought": "分别以能否移动、能否感知环境、能否自己做决定为准，给家中电器分三次类，结果会一样吗？",
+    "source": "Ars Electronica",
+    "url": "https://ars.electronica.art/aeblog/en/2026/11/24/machines-like-us/",
+    "date": "2026-11-24",
+    "issue": "2026-12-16",
+    "cover": {
+      "kind": "资料图",
+      "src": "./media/first-68.jpg",
+      "caption": "Tesla Optimus 人形机器人",
+      "credit": "Steve Jurvetson",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Latest_Tesla_Optimus_Humanoid_Robot.jpg",
+      "theme": "topic",
+      "focus": "50% 18%"
+    }
+  }
+]
