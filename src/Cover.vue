@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import Editorial from "./Editorial.vue";
 import { computed, ref, watch, useId } from "vue";
 export type Visual = {
   theme: string;
@@ -503,6 +504,7 @@ const t = computed(() => props.cover.theme);
         Skills
       </text>
     </g>
+    <Editorial v-else-if="t && t !== 'topic'" :theme="t" :title="title" />
     <g v-else>
       <rect width="800" height="540" :fill="'url(#' + id + 'dark)'" />
       <path
