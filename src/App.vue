@@ -7,6 +7,7 @@ type Story = {
   title: string;
   tag: string;
   intro: string;
+  summary?: string;
   body: string;
   thought: string;
   source: string;
@@ -59,6 +60,7 @@ const list = computed(() =>
         s.title.replaceAll("‑", "-"),
         s.category,
         s.intro,
+        s.summary,
         s.tag,
         s.source,
         s.body,
@@ -276,7 +278,11 @@ onMounted(async () => {
   <p v-else>{{ error ? "内容加载失败，请刷新重试。" : "正在加载…" }}</p>
   <dialog ref="modal" @click.self="modal?.close()">
     <div v-if="active">
-      <button class="close" aria-label="关闭" @click="modal?.close()">×</button>
+      <div class="closebar">
+        <button class="close" aria-label="关闭" @click="modal?.close()">
+          ×
+        </button>
+      </div>
       <Cover
         :cover="active.cover"
         :title="active.title"
@@ -290,11 +296,15 @@ onMounted(async () => {
           >{{ active.source }}　·　原文 {{ active.date }}　·　收录
           {{ active.issue }}</small
         >
-        <p>{{ active.intro }}</p>
-        <h3>为什么值得关注</h3>
-        <p>{{ active.body }}</p>
+        <p class="lead">{{ active.intro }}</p>
+        <template v-if="active.summary">
+          <h3>报道摘要</h3>
+          <p class="detail">{{ active.summary }}</p>
+        </template>
+        <h3>{{ active.summary ? "编辑分析" : "为什么值得关注" }}</h3>
+        <p class="detail">{{ active.body }}</p>
         <h3>换个角度看</h3>
-        <p>{{ active.thought }}</p>
+        <p class="question">{{ active.thought }}</p>
         <div class="actions">
           <a
             class="read"
