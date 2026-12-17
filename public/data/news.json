@@ -1,5 +1,120 @@
 [
   {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "source": "Google",
+    "date": "2026-12-16",
+    "title": "Gemini Live Duplex 1 能边听边说了",
+    "tag": "实时对话",
+    "intro": "当你说到一半突然改口，语音助手能立刻跟上吗？Google 发布了能同时处理画面、听取语音和开口回应的 Gemini Live Duplex 1。",
+    "summary": "Google 同时公布 Gemini Live 1 和 Gemini Live Duplex 1。前者升级面向大规模使用的实时语音和视频对话引擎，后者尝试全双工对话。所谓全双工，是说模型在输出声音时，仍能接收用户的语音和摄像头里的画面。",
+    "body": "有些语音助手把停顿当作一句话的结束。你还在想下一个词，它已经抢先回答。全双工给了模型在说话时继续听的机会。\n\n例如你在厨房里指着两种食材，说到一半又把其中一种换掉。判断助手能否跟上，可以听它多久才修正建议，也可以观察它会不会把旁人的谈话误当成指令。",
+    "thought": "你会在什么场景下希望助手不打断你说话？",
+    "category": "AI 与模型",
+    "issue": "2026-12-17",
+    "id": "82c960500bae17b2a702",
+    "cover": {
+      "theme": "assistant",
+      "label": "实时对话"
+    }
+  },
+  {
+    "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+    "source": "NASA",
+    "date": "2026-12-16",
+    "title": "三十多位科学家如何拼出一张火星地图",
+    "tag": "火星探测",
+    "intro": "为规划“毅力号”攀登杰泽罗环形山边缘的路线，研究人员把这圈地貌划成 36 个区块，分头绘制再拼合。",
+    "summary": "NASA 火星 2020 任务团队利用轨道观测图像，在每块分区上标出不同岩石之间的界线。制图负责人再逐一检查接缝处是否一致，最终汇成地质图。团队还制作了一张简化的基岩解释图，把复杂的地貌归纳为九个岩石单元。",
+    "body": "相邻区块可能由不同的人绘制，一条边界到了接缝却不能突然消失。统一大家对岩石类型的判断，是拼图时最费心的环节之一。\n\n对地面团队来说，地图还要回答一个实际问题。火星车在有限的行驶距离内，在哪里停下来观察最有价值？把路线叠在岩石单元上，便能提前找出有机会接触不同地质时期的地点。",
+    "thought": "如果让你给某个火星区域起名，你会用地球上哪个地方作参照？",
+    "category": "前沿科技",
+    "issue": "2026-12-17",
+    "id": "cd43f6d8e2cbdc0bd3e2",
+    "cover": {
+      "theme": "orbit",
+      "label": "火星探测"
+    }
+  },
+  {
+    "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+    "source": "Science News",
+    "date": "2026-12-16",
+    "title": "在高压下，超导温度接近水的冰点",
+    "tag": "超导材料",
+    "intro": "研究人员把含镧、钪和氢的材料夹在两颗金刚石之间，在接近零摄氏度时观测到了超导现象。",
+    "summary": "据 Science News 报道，三组研究团队研究了这种富氢材料。在金刚石挤压形成的高压环境中，材料进入超导状态的温度接近水的冰点。要理解这个结果，温度和压力两个条件缺一不可。",
+    "body": "普通导线通电时，一部分能量会以热量散失。超导材料在特定条件下可以让电流无电阻地通过。工作温度升高，有望降低制冷难度。\n\n不过，金刚石之间的小样品和几公里长的电缆，需要完全不同的工程条件。能不能在较低压力下保持这种状态，决定了这条研究路线离电网实际应用还有多远。",
+    "thought": "如果超导材料真能工作在零度左右，你会先想到哪件用电设备？",
+    "category": "前沿科技",
+    "issue": "2026-12-17",
+    "id": "5ce8d7bbf23ad8722339",
+    "cover": {
+      "theme": "atom",
+      "label": "超导材料"
+    }
+  },
+  {
+    "url": "https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216",
+    "source": "MIT News",
+    "date": "2026-12-16",
+    "title": "孩子阅读时，视线移动能告诉我们什么？",
+    "tag": "眼动追踪",
+    "intro": "MIT 本科生把眼动软件与机器学习结合，试着从阅读时的视线运动中找出阅读障碍线索。",
+    "summary": "MIT 本科生 Chase Vanias 在一门计算机视觉课后开始了为期一年的 SuperUROP 研究。他把眼动追踪软件与机器学习结合，探索能否用儿童阅读时的视线变化，为识别阅读障碍提供额外线索。",
+    "body": "读一句话时，眼睛会在字词上短暂停留，有时还会回到上一行。眼动软件能记录这一过程，帮助研究者看到阅读速度这个总数里藏着哪些差异。\n\n不过，遇到陌生词、分心或版面拥挤也会让人回看。要判断这些信号是否有用，必须考虑阅读材料和个体差异。这项学生研究还不能用来给孩子下诊断。",
+    "thought": "你读一段难懂的文字时，会不自觉地反复看同一行吗？",
+    "category": "未来生活",
+    "issue": "2026-12-17",
+    "id": "941b738f3122ec3fce6f",
+    "cover": {
+      "kind": "原文图",
+      "src": "https://news.mit.edu/sites/default/files/download/202612/MIT-Chase-Vanias-01-Press.jpg",
+      "source": "https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216",
+      "caption": "MIT News 原文配图",
+      "credit": "Photo: Jodi Hilton",
+      "license": "CC BY-NC-ND 3.0",
+      "terms": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "theme": "eyes",
+      "label": "眼动追踪"
+    }
+  },
+  {
+    "url": "https://www.archdaily.com/1013430/loma-sagrada-house-salagnac-arquitectos",
+    "source": "ArchDaily",
+    "date": "2026-12-16",
+    "title": "在旧牧场上建房，能少动多少土？",
+    "tag": "建筑",
+    "intro": "Loma Sagrada House 所在的山坡曾因放牧而失去部分植被。设计师选择让房子适应坡度，尽可能保留脚下的土壤。",
+    "summary": "据建筑事务所 Salagnac Arquitectos 介绍，项目采用桩基，尽量减少挖土填土，为建筑周围植被恢复留出空间。主楼结合山坡地形布置，同时通过遮阳、自然通风和邻近植被改善室内环境。",
+    "body": "一块看似空着的地，下面可能还保留着根系和能吸收雨水的土层。施工阶段保留下来的土壤，决定了植物日后能从怎样的基础上生长。\n\n要了解这种做法的效果，除了看完工照片，还可以比较不同年份的植被覆盖、雨后径流和夏季室温。沿着同一条坡道再走几次，会比只看一张绿色外观图更有说服力。",
+    "thought": "如果在你家附近盖房，你会愿意保留多少原有植被？",
+    "category": "艺术与设计",
+    "issue": "2026-12-17",
+    "id": "fcc12527206eff5854ff",
+    "cover": {
+      "theme": "house",
+      "label": "建筑"
+    }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+    "source": "ScienceDaily",
+    "date": "2026-12-15",
+    "title": "一米长的蝎子曾活在树出现之前",
+    "tag": "古生物",
+    "intro": "约 4.15 亿年前，地球上还没有树，一种身长约一米的巨蝎已经出现。它留下的化石在博物馆里存放了 150 多年。",
+    "summary": "曼彻斯特大学与伦敦自然历史博物馆的研究人员重新鉴定了化石，确认 Praearcturus gigas 是目前已知体型最大的蝎子。研究团队根据保存下来的身体部分估算了它的长度，并提出它可能在水中和陆地之间活动。",
+    "body": "把卷尺拉开一米，放在咖啡桌边，再想象一只蝎子从这头伸到那头。更难想象的是它身后的风景，当时还没有今天这样的森林。\n\n身体有多长和它在哪里生活，需要不同类型的证据。化石的尺寸可以帮助推算前者，至于它怎样移动、在水中待多久，还需要结合身体构造与化石保存的环境来判断。",
+    "thought": "如果给这只巨蝎画一幅生活场景，哪些细节有化石作证，哪些需要靠想象补上？",
+    "category": "意料之外",
+    "issue": "2026-12-17",
+    "id": "803e9addcab6e6d15f61",
+    "cover": {
+      "theme": "fossil",
+      "label": "古生物"
+    }
+  },
+  {
     "id": "tech0",
     "category": "AI 与模型",
     "tag": "新模型",
