@@ -1,5 +1,189 @@
 [
   {
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source": "Google DeepMind",
+    "date": "2026-12-27",
+    "title": "Gemini 开始拒绝“帮你破解加密”的请求",
+    "tag": "密码安全",
+    "intro": "Google DeepMind 给最新 Gemini 模型加上保护措施，阻止它被用来削弱广泛使用的密码方案。",
+    "summary": "Google DeepMind 发布说明，更新生成式 AI 禁用政策，明确禁止用其模型降低广泛使用密码学的安全性，并已在 Carbon 与 Neon 等最新 Gemini 模型上线防护，针对破解密码方案、削弱密码学困难假设、缩小影响密码学的复杂度类差距等请求。此前美国 NSA 等机构建议加速迁移到后量子加密，Google 与另外八家 AI 和互联网公司作出承诺。",
+    "body": "加密保护聊天、支付和软件更新；若模型能降低攻击门槛，风险从“理论”变成“可操作”。Google 的做法是把这类请求挡在模型外，同时声称尽量少影响防守性安全研究、教育和科学用途，预计受影响的只是极少数特定请求。\n\n对普通用户，这不是手机里多了一个开关，而是服务端行为变化：你提问时可能得到拒绝。防护是否精准，要看它能否区分“研究如何防守”和“帮忙攻破”，这需要长期对抗测试。",
+    "thought": "当 AI 拒绝回答一个安全问题时，你怎么判断它是保护还是误伤？",
+    "category": "AI 与模型",
+    "issue": "2026-12-28",
+    "id": "a696edd28276d6cb91fa",
+    "cover": {
+      "theme": "assistant",
+      "label": "密码安全"
+    }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+    "source": "ScienceDaily",
+    "date": "2026-12-21",
+    "title": "小线虫发育时，主动删掉约61%的DNA",
+    "tag": "基因组删减",
+    "intro": "一种叫 Auanema rhodense 的线虫，在胚胎阶段就删掉自己约61%的基因组，只把完整版本留给少数细胞。",
+    "summary": "华威大学 Andre Pires da Silva 团队与 Wellcome Sanger Institute 合作，用能读取长段重复序列的长读长测序重新分析 A. rhodense。此前因重复DNA处理困难，基因组被低估。研究发现该线虫胚胎发育中删除约61%的DNA，身体多数细胞只保留约6000万个DNA字母，而生殖系细胞保留约1.8亿个完整序列；它有三种性别形态。",
+    "body": "多数动物每个细胞携带同一套说明书；这种线虫却在胚胎期就把大部分“说明书”撕掉，只在将产生卵和精子的细胞里留下完整版。已知生物学解释尚缺：团队直言仍不知道为什么这样做。\n\n若能弄清它如何精确删除大段DNA，可能启发新的基因组编辑工具——这是研究者的长期设想，不是已有产品。对普通人而言，更现实的联想是：我们熟悉的“遗传信息在全身一致”并非自然界的铁律。",
+    "thought": "如果身体大多数细胞只需半套基因，那“完整基因组”到底保存在哪里？",
+    "category": "科学与未知",
+    "issue": "2026-12-28",
+    "id": "e5d4304ca01d9b55bb43",
+    "cover": {
+      "theme": "atom",
+      "label": "基因组删减"
+    }
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "source": "Google",
+    "date": "2026-12-22",
+    "title": "Gemini Helium 发布：Google 把重心放回后训练",
+    "tag": "模型发布",
+    "intro": "Google DeepMind 发布 Gemini Helium，面向高并发负载兼顾能力与速度；团队同时复盘 Gemini 后训练流程的重建。",
+    "summary": "Google DeepMind 副总裁 Melvin Johnson 在问答中介绍，团队从 Gemini 3 之后重建了编码与智能体数据、后训练配方和评估流程，先以小模型快速迭代，再应用到新基础模型上，并称 Helium 面向高吞吐工作负载，兼顾智能与速度。文中提到与 Gemini Carbon 相比，Neon 的“服务不足”降低43%、“过度伸手”降低13%，并称以十万名 Google 工程师参与测试。",
+    "body": "后训练是在基础模型上继续调教，让它更会写代码、更守规矩。Google 承认代理式编码兴起时存在差距，于是先在小模型上跑 tight loop，再把经验用到新基座；Helium 则瞄准需要大量调用的场景，减少输出词、提高速度。\n\n对普通用户，体感可能是 Gemini 应用里回答更快、批量任务更省额度；但“智能与效率兼顾”是厂商定位，具体任务上是否以质量换速度，要看实际评测。43% 与13%是相对降幅，不是百分点。",
+    "thought": "你更希望 AI 回得快一点，还是想得更久一点？",
+    "category": "AI 与模型",
+    "issue": "2026-12-28",
+    "id": "3dfee51dbd73b060c5cb",
+    "cover": {
+      "theme": "assistant",
+      "label": "模型发布"
+    }
+  },
+  {
+    "url": "https://spectrum.ieee.org/analog-ai-chips",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-26",
+    "title": "数据中心想用模拟计算，绕开“等数据”",
+    "tag": "模拟芯片",
+    "intro": "Mythic AI 计划2027年推出用于大语言模型的 Vanguard，它和多数 AI 加速器不同：在存储处直接做模拟计算。",
+    "summary": "IEEE Spectrum 报道，Mythic AI 将于2027年发布面向大语言模型负载的 Vanguard，采用模拟计算，在存储单元内直接完成运算，省去数据在存储与逻辑芯片间搬运的等待。文中提到，研究人员在 Nvidia H100 上测试多个开源大语言模型时，处理器平均闲置超过一半时间；多数 GPU 功耗花在内存访问上。模拟硬件在精度、制造差异和电压温度波动上仍有挑战。",
+    "body": "大模型要反复取用权重，数据搬运拖慢了通用芯片，模拟计算把“乘法求和”放进存储里做，理论上省电省时。但模拟电路天生“发糊”，精度不如数字存储，对制造误差和温度电压变化更敏感，这也是业内曾转向纯数字方案的原因。\n\n对普通人的影响体现在数据中心电费与响应速度的长期变化上，而不是手机立刻变快。Vanguard 目前是计划中的产品，能否在真实负载上兑现效率，还要看工程落地。",
+    "thought": "你上次觉得电脑“卡”，是在等计算，还是在等数据来回跑？",
+    "category": "前沿科技",
+    "issue": "2026-12-28",
+    "id": "970c01381978cd51c271",
+    "cover": {
+      "kind": "资料图",
+      "src": "./media/tech7.jpg",
+      "caption": "悉尼 Macquarie Telecom 机房，非报道项目现场",
+      "credit": "Lgate74",
+      "license": "CC BY 3.0",
+      "terms": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Dcentre_racks.jpg",
+      "theme": "simulation",
+      "label": "模拟芯片"
+    }
+  },
+  {
+    "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+    "source": "MIT News",
+    "date": "2026-12-23",
+    "title": "不用直接照光，也能读出原子的量子态",
+    "tag": "量子测量",
+    "intro": "麻省理工物理学家用穿过原子云的极化激元，探测旁边另一颗原子的状态，而且不使它坍缩。",
+    "summary": "MIT 研究团队让单光子穿过强相互作用原子云，光子减速并与原子形成兼具物质与光性质的极化激元；再用这些极化激元探测云外独立的 Rydberg 原子。研究者称该方法可非破坏性地检测原子量子态，速度比常规检测快100倍以上，目标是缓解未来量子计算机读出步骤的瓶颈。",
+    "body": "通常测量一个原子的量子态，测量本身就会把状态“问没”；这里借助光与原子云的相互作用，间接感知另一颗原子，相当于用手电筒照房间，却看见光束外的物体。速度提升来自读出更快，不代表整台量子计算机已经可用。\n\nMIT 团队同时在推进具备一万个原子、可连续运行的装置。对普通人来说，量子计算的加速若落在药物筛选或材料模拟上，前提正是这类读出环节先过关；目前仍是实验阶段。",
+    "thought": "“看见却不碰”的测量，在日常生活里让你想到什么？",
+    "category": "前沿科技",
+    "issue": "2026-12-28",
+    "id": "69a10536a2b6ea78b850",
+    "cover": {
+      "kind": "原文图",
+      "src": "https://news.mit.edu/sites/default/files/download/202612/MIT-rydberg_atom-01-press.jpg",
+      "source": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+      "caption": "MIT News 原文配图",
+      "credit": "Sampson Wilcox, RLE",
+      "license": "CC BY-NC-ND 3.0",
+      "terms": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "theme": "atom",
+      "label": "量子测量"
+    }
+  },
+  {
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-24",
+    "title": "人形机器人开始拆掉双腿，改坐轮子",
+    "tag": "轮式机器人",
+    "intro": "尽管双足演示热闹，真正进工厂的商业部署还很少；Walden、Apptronik 等公司把轮式底座当作更务实的路线。",
+    "summary": "IEEE Spectrum 报道，人形机器人尚未在大型商业场景中大规模部署，成本、复杂度和持续平衡带来的风险是障碍：双足机器人若摔倒可能伤及旁边的人，因此常在仓库或工厂里被安全围栏隔开。Walden Robotics 2026年从丰田研究院分拆，计划2027年量产轮式人形 Walden 1；Apptronik 的 Apollo 2 可选腿或轮式底座，其客户多数暂不需要腿。",
+    "body": "双足的好处是适应台阶和楼梯，代价是时刻维持平衡；在平坦的仓库地面上，轮子更稳、更便宜，也更容易与人共处。安全逻辑很直接：不会翻倒的机器，才敢让人站在旁边。\n\n对普通人的现实意义在未来几年物流与工厂岗位：先出现的是带轮子的“半人形”，而不是科幻片里的双足同事。什么时候该用腿，取决于地面是否有台阶、坡道和狭窄空间，而非外观。",
+    "thought": "如果机器人只在平地上干活，你还愿意把它叫“人形机器人”吗？",
+    "category": "前沿科技",
+    "issue": "2026-12-28",
+    "id": "2f1792d1573d1c2b274e",
+    "cover": {
+      "kind": "资料图",
+      "src": "./media/first-68.jpg",
+      "caption": "Tesla Optimus 人形机器人",
+      "credit": "Steve Jurvetson",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Latest_Tesla_Optimus_Humanoid_Robot.jpg",
+      "theme": "simulation",
+      "focus": "50% 18%",
+      "label": "轮式机器人"
+    }
+  },
+  {
+    "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
+    "source": "designboom",
+    "date": "2026-12-26",
+    "title": "唱片立起来转，唱针要自己压住沟槽",
+    "tag": "竖版唱机",
+    "intro": "洛杉矶 Ruka Studio 做出竖放的唱机 TD-1：铝制机身宽约三英寸，唱片像画一样立在墙上或架上转动。",
+    "summary": "Ruka Studio 由前苹果工程师与设计师组成，推出垂直唱机 TD-1。机身是宽约三英寸的窄铝条，高12英寸、厚1.6英寸，唱臂横跨唱片表面。由于竖直播放失去部分重力帮助，机器用磁力夹固定唱片，并加入按唱头规格自动校准、播放中持续调节针压的系统；皮带驱动把唱盘与电机振动隔开。",
+    "body": "传统唱机靠重力和唱臂平衡让唱针贴住纹路；唱片竖起来后，这一步需要电路与机械补偿，否则唱针要么跳槽、要么压力过大磨损唱片。磁力夹和自动针压是为此而设，皮带驱动则减少电机抖动。\n\n对普通听者，它首先是家具与视觉：唱片封套颜色成了墙面的一部分。产品处于展示阶段，自动针压对轻微翘曲唱片的实际表现，取决于厂家描述，而非独立测试。",
+    "thought": "如果唱片挂在墙上，你更在意它的声音，还是它今天的样子？",
+    "category": "艺术与设计",
+    "issue": "2026-12-28",
+    "id": "044fccf58c19bdd1d6b5",
+    "cover": {
+      "theme": "studio",
+      "label": "竖版唱机"
+    }
+  },
+  {
+    "url": "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light",
+    "source": "Science News",
+    "date": "2026-12-22",
+    "title": "霓虹脂鲤的细胞，加点染料就能发激光",
+    "tag": "生物激光",
+    "intro": "自然界并非只给激光物理灵感：霓虹脂鲤的细胞在染料和能量补给下，能变成微小的激光发射器。",
+    "summary": "Science News 报道，研究者利用霓虹脂鲤的细胞制成微型激光器：只需加入一种染料并给予能量输入，细胞就能发出方向集中的光束。报道将这一工作放在自然界长期启发激光物理的脉络中，但未给出具体细胞类型、阈值功率或光束参数。",
+    "body": "激光需要三样东西：发光物质、泵浦能量和让光来回放大的腔。这里的发光物质来自鱼体细胞内的天然色素，染料与外部能量补足另外两项，细胞本身充当微型光学腔。\n\n对普通人，这类“活体材料激光”目前更接近实验室里的物理演示，距离照明或医疗设备尚远。它真正的启发是：生物结构可以用来约束光，而不只是被光观察。具体效率与稳定性仍需实验数据。",
+    "thought": "如果细胞能发激光，你最先想到用它照什么？",
+    "category": "科学与未知",
+    "issue": "2026-12-28",
+    "id": "84b950fbed838eb2e5f6",
+    "cover": {
+      "theme": "light",
+      "label": "生物激光"
+    }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+    "source": "ScienceDaily",
+    "date": "2026-12-22",
+    "title": "鲶鱼身上的肿瘤，能在鱼之间“搬家”",
+    "tag": "传染性癌症",
+    "intro": "新英格兰湖泊里的棕须鲶鱼，身上黑色隆起并非各自长出——活着的肿瘤细胞能从一条鱼传到另一条鱼身上。",
+    "summary": "科学家确认，Lake Memphremagog 等地棕须鲶鱼的黑色皮肤肿瘤是淡水鱼中首例已知传染性癌症。2012年起钓客与生物学家注意到病灶增多，到2014年近三分之一鱼只出现病变。肿瘤细胞像寄生虫一样在个体间传播，而非每条鱼独立发病。研究团队强调肿瘤细胞不能感染其他物种，对人类无已知风险，病鱼可安全触摸与研究。",
+    "body": "普通肿瘤由自身细胞失控繁殖形成；这里却是“别人的肿瘤”在鱼群中接力，活细胞进入新宿主后继续生长。类似现象此前见于塔斯马尼亚袋獾和狗，但淡水鱼是头一回。\n\n若假设你在湖边钓鱼，这不意味湖水变得危险——研究团队明确说肿瘤不能跨物种感染。真正值得留意的是鱼群长期命运：带瘤鱼仍能存活数年，但科学家还不清楚这种疾病会如何改变种群规模。",
+    "thought": "下次在湖边看到鱼身上的黑斑，你会先想到寄生虫，还是肿瘤？",
+    "category": "意料之外",
+    "issue": "2026-12-28",
+    "id": "026c5adf432dbd80c036",
+    "cover": {
+      "theme": "atom",
+      "label": "传染性癌症"
+    }
+  },
+  {
     "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
     "source": "GitHub",
     "date": "2026-12-21",
