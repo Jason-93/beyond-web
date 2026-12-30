@@ -1,5 +1,120 @@
 [
   {
+    "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-27",
+    "title": "翼身融合客机 Jet1 接近首飞",
+    "tag": "航空工程",
+    "intro": "JetZero 正在加州莫哈韦沙漠组装全尺寸翼身融合验证机 Jet1，目标 2027 年底首飞，称可让客机省油多达一半。",
+    "summary": "JetZero 在莫哈韦沙漠组装全尺寸翼身融合验证机 Jet1，计划 2027 年底首飞。该设计把机身与机翼融合成一个升力面，几乎整个机体都能产生升力，发动机置于后部上方以降低地面噪音并提升效率。公司称这种飞机可让客机燃油消耗减少多达一半。美国空军投入 2.35 亿美元，联合航空和阿拉斯加航空的风投也参与投资。无人全尺寸翼身融合客机此前尚未出现。",
+    "body": "传统客机靠管状机身装人，靠机翼产生大部分升力；翼身融合把两者合成一个宽扁的升力体，理论上能减少阻力、增加空间。对普通乘客来说，如果这种设计成功，未来机票可能因省油而更便宜，客舱也可能更宽、窗户更大。但 Jet1 只是验证机，距离载客适航还有多年认证。公司声称的省油比例是在设计层面，实际飞行数据尚未公布，而且发动机置于机背也会带来维修和结构重量等新问题。",
+    "thought": "如果将来坐上这种宽扁机舱的飞机，你会最先注意到窗户还是噪音的变化？",
+    "category": "前沿科技",
+    "issue": "2026-12-30",
+    "id": "711cf7f3c85b23f690c5",
+    "cover": {
+      "theme": "simulation",
+      "label": "航空工程"
+    }
+  },
+  {
+    "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+    "source": "MIT News",
+    "date": "2026-12-23",
+    "title": "成年大脑皮层也能快速学新东西",
+    "tag": "脑科学",
+    "intro": "MIT 科学家发现，成年大脑新皮层存在一种快速突触可塑性，可能解释人为何能一两次就学会新信息。",
+    "summary": "MIT 团队在成年大脑新皮层发现一种快速突触可塑性。传统模型认为，神经元需要反复以 10 至 20 毫秒的时间差放电约 100 次，才能增强或减弱连接。但新研究发现皮层能像海马体一样快速改变，这或许解释了成年大脑为何能从单次或少数几次经历中学习。研究由 Courtney Yaeger、Raúl Mojica Soto-Albors 和 Mark Harnett 等人完成。",
+    "body": "突触是神经元之间的连接点，可塑性就是这些连接强度能随经历改变。传统学习模型依赖反复练习，比如背单词要重复多次；新发现提示皮层本身就有快速调整的机制，不需要每次都靠海马体中转。对普通人来说，如果能理解这一机制，未来或许能设计出更符合大脑节奏的学习方法，比如利用短时高频的间隔重复。但这是基础研究，距离指导日常学习还有距离，也不意味着成年人可以轻松学会任何技能。",
+    "thought": "回想你最近一次“一学就会”的经历，当时是反复练习还是突然开窍？",
+    "category": "科学与未知",
+    "issue": "2026-12-30",
+    "id": "3b8b12fe814b98b369c9",
+    "cover": {
+      "kind": "原文图",
+      "src": "https://news.mit.edu/sites/default/files/download/202612/MIT-Brain-Plasticity-01-press.jpg",
+      "source": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+      "caption": "MIT News 原文配图",
+      "credit": "Getty Images",
+      "license": "CC BY-NC-ND 3.0",
+      "terms": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "theme": "atom",
+      "label": "脑科学"
+    }
+  },
+  {
+    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-29",
+    "title": "月球上的无线电频段，2027 年开分",
+    "tag": "航天通信",
+    "intro": "国际电信联盟将于 2027 年在上海开会，首次考虑为月球表面和环月通信划分专用频段。",
+    "summary": "国际电信联盟世界无线电通信大会（WRC-27）将于 2027 年 10 至 11 月在上海举行，预计约 160 个国家参加。会议将首次考虑为月球表面和环月飞行器之间划分专用频段。NASA 计划 2027 年执行 Artemis 任务，Intuitive Machines 和 Firefly Aerospace 也计划在 2027 年前后登月。2026 年 11 月，ITU 成员已通过首个月球通信决定，但尚未分配具体频段。",
+    "body": "无线电频段就像空中的车道，频率相近的信号会互相干扰。过去这些频段主要在地球上分配，现在月球任务增多，通信需求也来了。对普通人来说，这听起来遥远，但如果未来能看高清月球直播或参与太空旅游，背后就需要这些频段规则来避免信号打架。不过，会议只是考虑分配，离实际落地还有时间，而且目前还没有划定任何具体频段，轨道上的天文观测也可能需要保护频段。",
+    "thought": "下次看卫星直播时，你会好奇它的信号走的是哪条“车道”吗？",
+    "category": "前沿科技",
+    "issue": "2026-12-30",
+    "id": "ce969faaa20834e2118b",
+    "cover": {
+      "theme": "orbit",
+      "label": "航天通信"
+    }
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "source": "Google",
+    "date": "2026-12-29",
+    "title": "Gemini Helium：输出词少四成，智力不降",
+    "tag": "模型效率",
+    "intro": "Google 说新模型 Gemini Helium 在保持最高智能分数的同时，输出 token 数减少超过 40%。",
+    "summary": "Google 在 2026 年 12 月发布 Gemini Helium，称其在保持与顶级模型相同智能分数的前提下，输出 token 数减少超过 40%。官方称这一波模型重点在降低延迟和成本，同时提升实际表现。同期还发布了面向网络安全的 Gemini Titanium、图像编辑模型 Nano Banana 3、音乐模型 Lyria 4 和实时音视频对话模型 Gemini Live Duplex 1。Helium 的评测细节和与其他模型的对比方式未在摘要中展开。",
+    "body": "大模型回答时需要逐个生成 token（可理解为词或词的一部分），输出越长，等待越久、成本越高。Google 声称 Helium 用更少的输出词干同样的活，这通常意味着模型在规划回答时更精炼，减少了冗余展开。对于普通用户，如果假设你每天用 AI 写邮件或查资料，更短的输出可能意味着更快的响应和更低的订阅价格压力。不过，词少不等于正确率高，官方强调的“匹配最高智能分数”需要有具体评测任务和基线才能判断，目前公开信息只有厂商说法。",
+    "thought": "下次用 AI 回答问题时，你会留意它是不是比以前更啰嗦了吗？",
+    "category": "AI 与模型",
+    "issue": "2026-12-30",
+    "id": "3a38614c1e110685cf66",
+    "cover": {
+      "theme": "assistant",
+      "label": "模型效率"
+    }
+  },
+  {
+    "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
+    "source": "Colossal",
+    "date": "2026-12-23",
+    "title": "七台木机器在教堂里用丝巾传“信息”",
+    "tag": "动力装置",
+    "intro": "Pinaffo & Pluvinage 在法国一座历史教堂里安装七台同步动力装置，让双色丝巾在空中摆动，模仿早期电报和烽火。",
+    "summary": "艺术家组合 Pinaffo & Pluvinage 在法国 Châteaugiron 的 Les 3 CHA 艺术中心一座历史教堂内，创作了房间尺度的动力装置《Fanion Locomotion》。七台同步自动机排成一列，摆动双色丝绸长巾。作品灵感来自 Eadweard Muybridge 的运动摄影和烟信号、Chappe 电报等早期通信方式，装置轮廓借鉴了塔架和天线。",
+    "body": "早期通信靠的是把信号送上天空，比如烟柱或可动臂杆，远处的人解读其姿态。这些机器没有屏幕和文字，而是用布料在空中划出节奏，让信息变得可见。对普通观众来说，作品把“看不见的传输”变成可以站在教堂里看的风与颜色，也让人重新注意风力、机械同步和织物运动。当然，它不传递真实消息，是一种隐喻性的雕塑装置，不能当作通信技术来理解。",
+    "thought": "如果让你用家里的一块布和一台小风扇传递一条消息，你会怎么摆动它？",
+    "category": "艺术与设计",
+    "issue": "2026-12-30",
+    "id": "3137666f620e70389148",
+    "cover": {
+      "theme": "studio",
+      "label": "动力装置"
+    }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+    "source": "ScienceDaily",
+    "date": "2026-12-29",
+    "title": "最大黑猩猩群体永久分裂并互相攻击",
+    "tag": "动物行为",
+    "intro": "乌干达 Ngogo 的黑猩猩群落在统一数十年后，于 2018 年永久分裂成东西两派，随后西派多次袭击东派成员。",
+    "summary": "得克萨斯大学奥斯汀分校等机构基于乌干达 Kibale 国家公园 Ngogo 黑猩猩群 30 年的野外观察，在《科学》发表研究。2015 年起，西群与中群开始互相回避，2018 年永久分裂。2018 至 2024 年，研究者直接目睹或高度确认了 7 起针对成年雄性的致命袭击和 17 起针对幼崽的袭击。遗传证据提示这种永久分裂在野生黑猩猩中约每 500 年才发生一次。",
+    "body": "黑猩猩通常采用“裂变-融合”模式：小群暂时分开，之后又聚在一起。永久分裂极为罕见，可能发生在雄性等级变动、关键个体死亡削弱了社群纽带之后。分裂后，西群对中群发动致命攻击，这为研究人类社会极化与群体暴力的起源提供了罕见的自然案例。对普通人来说，这说明“我们”与“他们”的界限一旦固化，冲突可能随之升级。但这是动物行为研究，不能简单套用到人类社会。",
+    "thought": "你有没有观察过一群动物或一群朋友如何逐渐分成两派？",
+    "category": "意料之外",
+    "issue": "2026-12-30",
+    "id": "1fbb496de32b497736d6",
+    "cover": {
+      "theme": "leaf",
+      "label": "动物行为"
+    }
+  },
+  {
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "source": "Google DeepMind",
     "date": "2026-12-27",
